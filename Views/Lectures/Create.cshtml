@@ -1,0 +1,22 @@
+﻿@model Lecture
+
+<h2>Add Lecture</h2>
+
+<form asp-action="Create" method="post" class="card p-3 shadow">
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label">Lecture Name:</label>
+        <input asp-for="Name" class="form-control" required>
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ClassId" class="form-label">Select Class:</label>
+        <select asp-for="ClassId" class="form-select" asp-items="ViewBag.Classes">
+            <option value="">-- Select Class --</option>
+        </select>
+        <span asp-validation-for="ClassId" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>

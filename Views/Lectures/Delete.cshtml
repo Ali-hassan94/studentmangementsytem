@@ -1,0 +1,14 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<div class="card p-4 shadow">
+    <h3 class="text-danger">Delete Confirmation</h3>
+    <p>Are you sure you want to delete <b>@Model.Name</b>?</p>
+
+    <form method="post">
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a href="/Classes" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

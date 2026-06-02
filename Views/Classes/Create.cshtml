@@ -1,0 +1,14 @@
+﻿@model Class
+
+<h2>Create Class</h2>
+
+<form method="post" class="card p-3 shadow">
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label">Class Name:</label>
+        <input asp-for="Name" class="form-control" required />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>
